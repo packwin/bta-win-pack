@@ -1,0 +1,14 @@
+[
+  {
+    "name": "winmod:furnace/coffee_roasted",
+    "type": "minecraft:smelting",
+    "input": {
+      "stack": {
+        "id": "winmod:item/coffee_beans"
+      }
+    },
+    "output": {
+      "id": "winmod:item/coffee_roasted"
+    }
+  }
+]

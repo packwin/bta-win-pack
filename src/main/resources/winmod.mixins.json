@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "packwin.winmod.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": ["ItemBucketMixin", "PlayerMixin", "WorldFeatureDungeonLootMixin", "WorldFeatureLabyrinthLootMixin"],
+  "client": []
+}

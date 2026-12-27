@@ -1,0 +1,214 @@
+[
+  {
+    "name": "winmod:workbench/thatch_from_wheat",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "WW",
+      "WW"
+    ],
+    "symbols": [
+      { "symbol": "W", "stack": { "id": "minecraft:item/wheat" } }
+    ],
+    "result": { "id": "winmod:block/thatch", "amount": 2 }
+  },
+  {
+    "name": "winmod:workbench/thatch_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "HHH"
+    ],
+    "symbols": [
+      { "symbol": "H", "stack": { "id": "winmod:block/thatch" } }
+    ],
+    "result": { "id": "winmod:block/thatch_slab", "amount": 6 }
+  },
+  {
+    "name": "winmod:workbench/thatch_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "H  ",
+      "HH ",
+      "HHH"
+    ],
+    "symbols": [
+      { "symbol": "H", "stack": { "id": "winmod:block/thatch" } }
+    ],
+    "result": { "id": "winmod:block/thatch_stairs", "amount": 6 }
+  },
+  {
+    "name": "winmod:workbench/thatch_from_spinifex",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "SS",
+      "SS"
+    ],
+    "symbols": [
+      { "symbol": "S", "stack": { "id": "minecraft:block/spinifex" } }
+    ],
+    "result": { "id": "winmod:block/thatch", "amount": 1 }
+  },
+  {
+    "name": "winmod:workbench/coffee_bucket_iron_from_milk",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "S",
+      "C",
+      "M"
+    ],
+    "symbols": [
+      {
+        "symbol": "M",
+        "stack": {
+          "id": "minecraft:item/bucket_iron",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "minecraft:milk"
+            }
+          }
+        }
+      },
+      { "symbol": "S", "stack": { "id": "minecraft:item/dust_sugar" } },
+      { "symbol": "C", "stack": { "id": "winmod:item/coffee_roasted" } }
+    ],
+    "result": {
+      "id": "minecraft:item/bucket_iron",
+      "tag": {
+        "State": {
+          "type": "TAG_String",
+          "value": "winmod:coffee"
+        },
+        "Charges": {
+          "type": "TAG_Int",
+          "value": 1
+        }
+      }
+    },
+    "consumeContainers": true
+  },
+  {
+    "name": "winmod:workbench/coffee_bucket_steel_from_milk",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "S",
+      "C",
+      "M"
+    ],
+    "symbols": [
+      {
+        "symbol": "M",
+        "stack": {
+          "id": "minecraft:item/bucket_steel",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "minecraft:milk"
+            }
+          }
+        }
+      },
+      { "symbol": "S", "stack": { "id": "minecraft:item/dust_sugar" } },
+      { "symbol": "C", "stack": { "id": "winmod:item/coffee_roasted" } }
+    ],
+    "result": {
+      "id": "minecraft:item/bucket_steel",
+      "tag": {
+        "State": {
+          "type": "TAG_String",
+          "value": "winmod:coffee"
+        },
+        "Charges": {
+          "type": "TAG_Int",
+          "value": 1
+        }
+      }
+    },
+    "consumeContainers": true
+  },
+  {
+    "name": "winmod:workbench/coffee_bucket_steel_upgrade_1_to_2",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "S",
+      "C",
+      "M"
+    ],
+    "symbols": [
+      {
+        "symbol": "M",
+        "stack": {
+          "id": "minecraft:item/bucket_steel",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "winmod:coffee"
+            },
+            "Charges": {
+              "type": "TAG_Int",
+              "value": 1
+            }
+          }
+        }
+      },
+      { "symbol": "S", "stack": { "id": "minecraft:item/dust_sugar" } },
+      { "symbol": "C", "stack": { "id": "winmod:item/coffee_roasted" } }
+    ],
+    "result": {
+      "id": "minecraft:item/bucket_steel",
+      "tag": {
+        "State": {
+          "type": "TAG_String",
+          "value": "winmod:coffee"
+        },
+        "Charges": {
+          "type": "TAG_Int",
+          "value": 2
+        }
+      }
+    },
+    "consumeContainers": true
+  },
+  {
+    "name": "winmod:workbench/coffee_bucket_steel_upgrade_2_to_3",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "S",
+      "C",
+      "M"
+    ],
+    "symbols": [
+      {
+        "symbol": "M",
+        "stack": {
+          "id": "minecraft:item/bucket_steel",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "winmod:coffee"
+            },
+            "Charges": {
+              "type": "TAG_Int",
+              "value": 2
+            }
+          }
+        }
+      },
+      { "symbol": "S", "stack": { "id": "minecraft:item/dust_sugar" } },
+      { "symbol": "C", "stack": { "id": "winmod:item/coffee_roasted" } }
+    ],
+    "result": {
+      "id": "minecraft:item/bucket_steel",
+      "tag": {
+        "State": {
+          "type": "TAG_String",
+          "value": "winmod:coffee"
+        },
+        "Charges": {
+          "type": "TAG_Int",
+          "value": 3
+        }
+      }
+    },
+    "consumeContainers": true
+  }
+]

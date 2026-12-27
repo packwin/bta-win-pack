@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "winmod:block/thatch_side",
+    "end": "winmod:block/thatch_end"
+  }
+}

@@ -1,0 +1,17 @@
+tile.winmod.thatch.name=Thatch Block
+tile.winmod.thatch.desc=A bundle of dry grass.
+
+tile.winmod.thatch.slab.name=Thatch Slab
+tile.winmod.thatch.slab.desc=A slab of bundled dry grass.
+
+tile.winmod.thatch.stairs.name=Thatch Stairs
+tile.winmod.thatch.stairs.desc=A sloped bundle of dry grass.
+
+item.winmod.coffee.beans.name=Coffee Beans
+item.winmod.coffee.beans.desc=A handful of energetic beans.
+
+item.winmod.coffee.roasted.name=Roasted Coffee
+item.winmod.coffee.roasted.desc=Aromatic coffee grinds.
+
+item.bucket.iron.coffee.name=Iron Bucket of Coffee
+item.bucket.steel.coffee.name=Steel Bucket of Coffee

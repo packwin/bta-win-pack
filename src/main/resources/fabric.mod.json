@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "examplemod",
+	"id": "winmod",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This mod aims to help new BTA modders.",
+	"name": "Win Mod",
+	"description": "Mod that adds a bunch of stuff I like.",
 	"authors": [
-		"Turnip Labs"
+		"packwin"
 	],
 	"contact": {
 		"homepage": "",
@@ -16,11 +16,14 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"turniplabs.examplemod.ExampleMod"
+			"packwin.winmod.WinMod"
+		],
+		"client": [
+			"packwin.winmod.WMClient"
 		]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+      "winmod.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",

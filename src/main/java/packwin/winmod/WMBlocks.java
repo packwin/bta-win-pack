@@ -1,0 +1,53 @@
+package packwin.winmod;
+
+import net.minecraft.core.block.*;
+import net.minecraft.core.block.material.Materials;
+import net.minecraft.core.block.tag.BlockTags;
+import net.minecraft.core.sound.BlockSounds;
+import packwin.winmod.blocks.BlockLogicCropsCoffee;
+import turniplabs.halplibe.helper.BlockBuilder;
+import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryCategory;
+import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryPlacement;
+
+public class WMBlocks {
+
+	public static Block<BlockLogicAxisAligned> thatch;
+	public static Block<BlockLogicSlab> thatchSlab;
+	public static Block<BlockLogicStairs> thatchStairs;
+
+	public static Block<BlockLogicCropsCoffee> coffeeCrop;
+
+	public static void register() {
+//		int startingBlockID = 12000;
+
+		thatch = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(.75f)
+			.setResistance(2.0f)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setBlockSound(BlockSounds.GRASS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("thatch", 12000, block -> new BlockLogicAxisAligned(block, Materials.LEAVES));
+
+		thatchSlab = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(.75f)
+			.setResistance(2.0f)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setBlockSound(BlockSounds.GRASS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("thatch_slab", 12001, block -> new BlockLogicSlab(block, thatch));
+
+		thatchStairs = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(.75f)
+			.setResistance(2.0f)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setBlockSound(BlockSounds.GRASS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("thatch_stairs", 12002, block -> new BlockLogicStairs(block, thatch));
+
+		coffeeCrop = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.0f)
+			.addTags(BlockTags.BROKEN_BY_FLUIDS)
+			.setBlockSound(BlockSounds.GRASS)
+			.build("coffee_crop", 12003, BlockLogicCropsCoffee::new);
+	}
+}

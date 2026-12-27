@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": { "cross":  "winmod:block/coffee_stage6"}
+}
