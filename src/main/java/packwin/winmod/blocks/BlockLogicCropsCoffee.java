@@ -11,7 +11,6 @@ import net.minecraft.core.entity.player.Player;
 import net.minecraft.core.enums.EnumDropCause;
 import net.minecraft.core.item.Item;
 import net.minecraft.core.item.ItemStack;
-import net.minecraft.core.item.Items;
 import net.minecraft.core.util.helper.Side;
 import net.minecraft.core.world.World;
 import net.minecraft.core.world.pos.TilePos;
@@ -27,7 +26,6 @@ public class BlockLogicCropsCoffee extends BlockLogicFlower {
 	public BlockLogicCropsCoffee(@NotNull Block<?> block) {
 		super(block);
 		block.setTicking(true);
-		float halfWidth = 0.5F;
 		this.setBlockBounds(0.0F, 0.0F, 0.0F, 1.0F, 0.25F, 1.0F);
 	}
 

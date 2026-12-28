@@ -1,13 +1,18 @@
 package packwin.winmod;
 
 import net.minecraft.core.block.*;
+import net.minecraft.core.block.entity.TileEntityDispatcher;
 import net.minecraft.core.block.material.Materials;
 import net.minecraft.core.block.tag.BlockTags;
 import net.minecraft.core.sound.BlockSounds;
-import packwin.winmod.blocks.BlockLogicCropsCoffee;
+import net.minecraft.core.util.collection.NamespaceID;
+import packwin.winmod.blocks.TileEntityPipe;
 import turniplabs.halplibe.helper.BlockBuilder;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryCategory;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryPlacement;
+
+import packwin.winmod.blocks.BlockLogicCropsCoffee;
+import packwin.winmod.blocks.BlockLogicPipe;
 
 public class WMBlocks {
 
@@ -16,6 +21,8 @@ public class WMBlocks {
 	public static Block<BlockLogicStairs> thatchStairs;
 
 	public static Block<BlockLogicCropsCoffee> coffeeCrop;
+
+	public static Block<BlockLogicPipe> pipe;
 
 	public static void register() {
 //		int startingBlockID = 12000;
@@ -49,5 +56,14 @@ public class WMBlocks {
 			.addTags(BlockTags.BROKEN_BY_FLUIDS)
 			.setBlockSound(BlockSounds.GRASS)
 			.build("coffee_crop", 12003, BlockLogicCropsCoffee::new);
+
+		TileEntityDispatcher.addMapping(TileEntityPipe.class, NamespaceID.fromPool(WinMod.MOD_ID, "pipe"));
+		pipe = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(1.0f)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setTileEntity(TileEntityPipe::new)
+			.setBlockSound(BlockSounds.METAL)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("pipe", 12004, BlockLogicPipe::new);
 	}
 }

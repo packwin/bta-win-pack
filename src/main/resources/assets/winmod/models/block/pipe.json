@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "winmod:block/pipe_side",
+    "out": "winmod:block/pipe_out",
+    "in": "winmod:block/pipe_in",
+    "side": "winmod:block/pipe_side"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "texture": "#out" },
+        "south": { "texture": "#in" },
+        "up":    { "texture": "#side", "rotation": 0 },
+        "down":  { "texture": "#side", "rotation": 180 },
+        "east":  { "texture": "#side", "rotation": 90 },
+        "west":  { "texture": "#side", "rotation": 270 }
+      }
+    }
+  ]
+}

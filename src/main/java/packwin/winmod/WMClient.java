@@ -6,9 +6,11 @@ import net.minecraft.client.render.block.model.BlockModelDispatcher;
 import net.minecraft.client.render.block.model.generic.BlockModelGenericAxis;
 import net.minecraft.client.render.block.model.BlockModelSlab;
 import net.minecraft.client.render.block.model.BlockModelStairs;
+import net.minecraft.client.render.block.model.generic.BlockModelGenericRotatable;
 import net.minecraft.client.render.item.model.ItemModelStandard;
 import net.minecraft.core.util.helper.Side;
 import packwin.winmod.blocks.BlockModelCoffeeCrop;
+import packwin.winmod.models.BlockModelPipe;
 import turniplabs.halplibe.event.defs.ClientEvents;
 import turniplabs.halplibe.util.dependency.Key;
 
@@ -28,6 +30,9 @@ public class WMClient implements ClientModInitializer{
 				.setTex("winmod:block/thatch_end", Side.TOP, Side.BOTTOM));
 
 			dispatcher.addDispatch(WMBlocks.coffeeCrop, new BlockModelCoffeeCrop<>(WMBlocks.coffeeCrop));
+
+			dispatcher.addDispatch(WMBlocks.pipe, new BlockModelPipe<>(WMBlocks.pipe,
+				BlockModelDispatcher.loadDataModel("winmod:block/pipe").asModel()));
 		});
 		ClientEvents.ITEM_MODEL_RELOAD.listen(Key.of(WinMod.MOD_ID), dispatcher -> {
 			dispatcher.addDispatch(new ItemModelStandard(WMItems.COFFEE_BEANS)

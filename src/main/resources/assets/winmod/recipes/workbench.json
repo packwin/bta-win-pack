@@ -210,5 +210,20 @@
       }
     },
     "consumeContainers": true
+  },
+  {
+    "name": "winmod:workbench/pipe",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "sSs",
+      "MMM",
+      "sSs"
+    ],
+    "symbols": [
+      { "symbol": "s", "stack": { "id": "minecraft:item/ingot_steel_crude" } },
+      { "symbol": "S", "stack": { "id": "minecraft:item/ingot_steel" } },
+      { "symbol": "M", "stack": { "id": "minecraft:block/mesh" } }
+    ],
+    "result": { "id": "winmod:block/pipe", "amount": 1 }
   }
 ]
