@@ -12,7 +12,7 @@
     "result": { "id": "winmod:block/thatch", "amount": 2 }
   },
   {
-    "name": "winmod:workbench/thatch_slab",
+    "name": "winmod:workbench/slab_thatch",
     "type": "minecraft:crafting/shaped",
     "pattern": [
       "HHH"
@@ -20,10 +20,10 @@
     "symbols": [
       { "symbol": "H", "stack": { "id": "winmod:block/thatch" } }
     ],
-    "result": { "id": "winmod:block/thatch_slab", "amount": 6 }
+    "result": { "id": "winmod:block/slab_thatch", "amount": 6 }
   },
   {
-    "name": "winmod:workbench/thatch_stairs",
+    "name": "winmod:workbench/stairs_thatch",
     "type": "minecraft:crafting/shaped",
     "pattern": [
       "H  ",
@@ -33,14 +33,15 @@
     "symbols": [
       { "symbol": "H", "stack": { "id": "winmod:block/thatch" } }
     ],
-    "result": { "id": "winmod:block/thatch_stairs", "amount": 6 }
+    "result": { "id": "winmod:block/stairs_thatch", "amount": 6 }
   },
   {
     "name": "winmod:workbench/thatch_from_spinifex",
     "type": "minecraft:crafting/shaped",
     "pattern": [
-      "SS",
-      "SS"
+      "SSS",
+      "SSS",
+      "SSS"
     ],
     "symbols": [
       { "symbol": "S", "stack": { "id": "minecraft:block/spinifex" } }
@@ -241,5 +242,261 @@
       { "symbol": "N", "stack":  { "id": "minecraft:block/block_nethercoal" } }
     ],
     "result": { "id": "winmod:block/beacon", "amount": 1 }
+  },
+  {
+    "name": "winmod:workbench/white_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 0}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 0},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/orange_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 1}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 16},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/magenta_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 2}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 32},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/light_blue_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 3}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 48},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/yellow_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 4}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 64},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/lime_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 5}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 80},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/pink_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 6}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 96},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/gray_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 7}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 112},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/light_gray_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 8}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 128},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/cyan_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 9}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 144},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/purple_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 10}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 160},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/blue_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 11}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 176},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/brown_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 12}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 192},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/green_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 13}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 208},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/red_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 14}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 224},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/black_wool_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 15}}],
+    "result": {"id": "winmod:block/slab_wool", "amount": 6, "meta": 240},
+    "group": "wool_slabs"
+  },
+  {
+    "name": "winmod:workbench/white_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 0}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 0},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/orange_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 1}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 16},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/magenta_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 2}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 32},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/light_blue_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 3}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 48},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/yellow_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 4}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 64},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/lime_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 5}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 80},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/pink_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 6}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 96},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/gray_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 7}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 112},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/light_gray_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 8}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 128},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/cyan_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 9}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 144},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/purple_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 10}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 160},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/blue_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 11}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 176},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/brown_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 12}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 192},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/green_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 13}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 208},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/red_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 14}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 224},
+    "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/black_wool_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": ["X  ", "XX ", "XXX"],
+    "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 15}}],
+    "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 240},
+    "group": "wool_stairs"
   }
 ]

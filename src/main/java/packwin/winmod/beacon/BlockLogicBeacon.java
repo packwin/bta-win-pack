@@ -1,7 +1,6 @@
 package packwin.winmod.beacon;
 
 import org.jetbrains.annotations.NotNull;
-import java.util.Random;
 
 import net.minecraft.core.block.Block;
 import net.minecraft.core.block.BlockLogic;
@@ -38,7 +37,7 @@ public class BlockLogicBeacon extends BlockLogic {
 	}
 
 	@Override
-	public boolean onInteracted(World world, TilePosc pos, Player player, Side side, double xHit, double yHit) {
+	public boolean onInteracted(@NotNull World world, @NotNull TilePosc pos, Player player, Side side, double xHit, double yHit) {
 		ItemStack held = player.getCurrentEquippedItem();
 		if (held == null || !held.getItem().equals(Items.DIAMOND)) return false;
 
@@ -57,8 +56,8 @@ public class BlockLogicBeacon extends BlockLogic {
 	}
 
 	@Override
-	public ItemStack[] getBreakResult(World world, EnumDropCause cause, int data, TileEntity tile) {
-		ItemStack stack = new ItemStack(WMBlocks.beacon);
+	public ItemStack[] getBreakResult(@NotNull World world, @NotNull EnumDropCause cause, int data, TileEntity tile) {
+		ItemStack stack = new ItemStack(WMBlocks.BEACON);
 		if (tile instanceof TileEntityBeacon beacon && beacon.radius > BeaconConfig.RADIUS) {
 			stack.getData().putInt("BeaconRadius", beacon.radius);
 		}
@@ -66,7 +65,7 @@ public class BlockLogicBeacon extends BlockLogic {
 	}
 
 	@Override
-	public void onPlacedByMob(World world, TilePosc pos, Side side, Mob mob, double x, double y) {
+	public void onPlacedByMob(World world, @NotNull TilePosc pos, @NotNull Side side, @NotNull Mob mob, double x, double y) {
 		if (world.isClientSide || !(mob instanceof Player player)) return;
 
 		ItemStack held = player.getCurrentEquippedItem();

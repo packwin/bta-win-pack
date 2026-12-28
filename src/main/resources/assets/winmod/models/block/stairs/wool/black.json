@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "minecraft:block/wool/black",
+    "top": "minecraft:block/wool/black",
+    "side": "minecraft:block/wool/black"
+  }
+}

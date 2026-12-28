@@ -7,7 +7,6 @@ import org.jetbrains.annotations.NotNull;
 
 /** Registers beacons that are not in the saved list yet. */
 public class TileEntityBeacon extends TileEntity {
-	private boolean registered;
 	public int radius;
 
 	@Override
@@ -28,7 +27,7 @@ public class TileEntityBeacon extends TileEntity {
 			);
 		}
 		if (worldObj == null || worldObj.isClientSide) return;
-		if (worldObj.getBlockType(tilePos) != WMBlocks.beacon) return;
+		if (worldObj.getBlockType(tilePos) != WMBlocks.BEACON) return;
 
 		BeaconStore.add(worldObj, tilePos.x(), tilePos.y(), tilePos.z()); // only adds if missing
 		radius = BeaconStore.getRadius(worldObj, tilePos.x(), tilePos.y(), tilePos.z());

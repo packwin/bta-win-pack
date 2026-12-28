@@ -12,10 +12,9 @@ import net.minecraft.client.render.block.model.generic.BlockModelGenericAxis;
 import net.minecraft.client.render.block.model.BlockModelSlab;
 import net.minecraft.client.render.block.model.BlockModelStairs;
 import net.minecraft.client.render.item.model.ItemModelStandard;
-import net.minecraft.client.render.particle.Particle;
-import net.minecraft.client.render.particle.ParticleEntry;
 import net.minecraft.core.util.helper.Side;
-import net.minecraft.core.world.World;
+import packwin.winmod.client.render.BlockModelGenericSlabWool;
+import packwin.winmod.client.render.BlockModelGenericStairsWool;
 import packwin.winmod.particles.ParticleBeaconSplash;
 import turniplabs.halplibe.event.defs.ClientEvents;
 import turniplabs.halplibe.helper.ParticleHelper;
@@ -29,26 +28,29 @@ public class WMClient implements ClientModInitializer{
 	@Override
 	public void onInitializeClient() {
 		ClientEvents.BLOCK_MODEL_RELOAD.listen(Key.of(WinMod.MOD_ID), dispatcher -> {
-			dispatcher.addDispatch(WMBlocks.thatch, new BlockModelGenericAxis<>(WMBlocks.thatch,
+			dispatcher.addDispatch(WMBlocks.THATCH, new BlockModelGenericAxis<>(WMBlocks.THATCH,
 				BlockModelDispatcher.loadDataModel("winmod:block/thatch").asModel()));
 
-			dispatcher.addDispatch(WMBlocks.thatchSlab, new BlockModelSlab<>(WMBlocks.thatchSlab)
+			dispatcher.addDispatch(WMBlocks.SLAB_THATCH, new BlockModelSlab<>(WMBlocks.SLAB_THATCH)
 				.setAllTextures("winmod:block/thatch_side")
 				.setTex("winmod:block/thatch_end", Side.TOP, Side.BOTTOM));
 
-			dispatcher.addDispatch(WMBlocks.thatchStairs, new BlockModelStairs<>(WMBlocks.thatchStairs)
+			dispatcher.addDispatch(WMBlocks.STAIRS_THATCH, new BlockModelStairs<>(WMBlocks.STAIRS_THATCH)
 				.setAllTextures("winmod:block/thatch_side")
 				.setTex("winmod:block/thatch_end", Side.TOP, Side.BOTTOM));
 
-			dispatcher.addDispatch(WMBlocks.coffeeCrop, new BlockModelCoffeeCrop<>(WMBlocks.coffeeCrop));
+			dispatcher.addDispatch(WMBlocks.CROPS_COFFEE, new BlockModelCoffeeCrop<>(WMBlocks.CROPS_COFFEE));
 
-			dispatcher.addDispatch(WMBlocks.pipe, new BlockModelPipe<>(WMBlocks.pipe,
+			dispatcher.addDispatch(WMBlocks.PIPE, new BlockModelPipe<>(WMBlocks.PIPE,
 				BlockModelDispatcher.loadDataModel("winmod:block/pipe").asModel()));
 
-			dispatcher.addDispatch(WMBlocks.beacon, new BlockModelStandard<>(WMBlocks.beacon)
+			dispatcher.addDispatch(WMBlocks.BEACON, new BlockModelStandard<>(WMBlocks.BEACON)
 				.setTex("winmod:block/beacon_top", Side.TOP)
 				.setTex("winmod:block/beacon_bottom", Side.BOTTOM)
 				.setTex("winmod:block/beacon_side", Side.NORTH, Side.SOUTH, Side.EAST, Side.WEST));
+
+			dispatcher.addDispatch(new BlockModelGenericSlabWool<>(WMBlocks.SLAB_WOOL));
+			dispatcher.addDispatch(new BlockModelGenericStairsWool<>(WMBlocks.STAIRS_WOOL));
 		});
 
 		ClientEvents.ITEM_MODEL_RELOAD.listen(Key.of(WinMod.MOD_ID), dispatcher -> {
@@ -65,12 +67,12 @@ public class WMClient implements ClientModInitializer{
 				new OptionsCategory("gui.options.page.controls.category.winmod")
 					.withComponent(new KeyBindingComponent(SpawnPreview.KEY)));
 
-			ParticleHelper.createParticle("winmod_beacon_splash", new ParticleEntry() {
-				@Override
-				public Particle newParticle(World world, double x, double y, double z, double xa, double ya, double za, int data) {
-					return new ParticleBeaconSplash(world, x, y, z, xa, ya, za);
-				}
-			});
+			ParticleHelper.createParticle("winmod_beacon_splash", (
+				world,
+				x, y, z,
+				xa, ya, za, data
+				) -> new ParticleBeaconSplash(world, x, y, z, xa, ya, za)
+			);
 		});
 
 	}

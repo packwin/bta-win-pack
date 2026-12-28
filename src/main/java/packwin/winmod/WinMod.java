@@ -5,8 +5,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import net.minecraft.core.data.DataLoader;
-import net.minecraft.core.item.ItemStack;
-import net.minecraft.core.item.Items;
 
 import turniplabs.halplibe.HalpLibe;
 import turniplabs.halplibe.event.defs.CommonEvents;

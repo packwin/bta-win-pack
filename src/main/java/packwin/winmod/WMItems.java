@@ -18,7 +18,7 @@ public class WMItems {
 
 		COFFEE_BEANS = new ItemBuilder(WinMod.MOD_ID)
 			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
-            .build(new ItemSeeds("coffee.beans", "winmod:item/coffee_beans", 25000, WMBlocks.coffeeCrop));
+            .build(new ItemSeeds("coffee.beans", "winmod:item/coffee_beans", 25000, WMBlocks.CROPS_COFFEE));
 
 		COFFEE_ROASTED = new ItemBuilder(WinMod.MOD_ID)
 			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))

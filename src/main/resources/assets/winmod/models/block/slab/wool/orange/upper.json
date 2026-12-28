@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab/upper",
+  "textures": {
+    "top": "minecraft:block/wool/orange",
+    "bottom": "minecraft:block/wool/orange",
+    "side": "minecraft:block/wool/orange"
+  }
+}
