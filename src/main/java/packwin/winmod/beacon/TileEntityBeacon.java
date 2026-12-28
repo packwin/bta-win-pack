@@ -1,11 +1,13 @@
 package packwin.winmod.beacon;
 
 import com.mojang.nbt.tags.CompoundTag;
+
 import net.minecraft.core.block.entity.TileEntity;
+
 import packwin.winmod.WMBlocks;
+
 import org.jetbrains.annotations.NotNull;
 
-/** Registers beacons that are not in the saved list yet. */
 public class TileEntityBeacon extends TileEntity {
 	public int radius;
 

@@ -1,8 +1,11 @@
 package packwin.winmod.blocks;
 
 import com.mojang.nbt.tags.CompoundTag;
+import net.minecraft.core.block.BlockLogicChest;
 import net.minecraft.core.block.BlockLogicRotatable;
 import net.minecraft.core.block.entity.TileEntity;
+import net.minecraft.core.block.entity.TileEntityBasket;
+import net.minecraft.core.block.entity.TileEntityChest;
 import net.minecraft.core.block.entity.TileEntityFurnace;
 import net.minecraft.core.item.ItemStack;
 import net.minecraft.core.player.inventory.container.Container;
@@ -19,13 +22,23 @@ public class TileEntityPipe extends TileEntity {
 
 		Direction out = BlockLogicRotatable.getDirectionFromMeta(worldObj.getBlockData(tilePos));
 		TileEntity from = worldObj.getTileEntity(tilePos.add(out.side().opposite().direction(), new TilePos()));
-		TileEntity to = worldObj.getTileEntity(tilePos.add(out, new TilePos()));
 
-		if (!(from instanceof Container) || !(to instanceof Container)) return;
+		TilePos targetPos = tilePos.add(out, new TilePos());
+		TileEntity to = worldObj.getTileEntity(targetPos);
 
-		Container source = (Container) from;
+		Container target = null;
+
+		if (to instanceof TileEntityChest) {
+			target = BlockLogicChest.getInventory(worldObj, targetPos);
+		} else if (to instanceof Container container) {
+			target = container;
+		}
+
+		if (!(from instanceof Container source) ||
+			target == null ||
+			to instanceof TileEntityBasket) return;
+
 		for (int i = 0; i < source.getContainerSize(); i++) {
-			// Only take from furnace output
 			if (from instanceof TileEntityFurnace && i != 2) continue;
 
 			ItemStack stack = source.getItem(i);
@@ -33,20 +46,19 @@ public class TileEntityPipe extends TileEntity {
 
 			ItemStack one = stack.copy();
 			one.stackSize = 1;
-			Container target = (Container) to;
-			int empty = 0;
-			for (int j = 0; j < target.getContainerSize(); j++) {
-				if (target.getItem(j) == null) empty++;
-			}
-			boolean moved = insert((Container) to, one, out);
+
+			boolean moved = insert(target, one, out);
+
 			if (moved) {
 				stack.stackSize--;
 				source.setItem(i, stack.stackSize == 0 ? null : stack);
+
 				from.setChanged();
 				to.setChanged();
 				return;
 			}
 		}
+
 	}
 
 	private boolean insert(Container target, ItemStack one, Direction out) {

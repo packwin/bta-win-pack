@@ -11,7 +11,9 @@
     "WorldFeatureDungeonLootMixin",
     "WorldFeatureLabyrinthLootMixin",
     "LevelStorageBaseMixin",
-    "SpawnerMobsMixin"
+    "SpawnerMobsMixin",
+    "TileEntityBasketMixin",
+    "TileEntityBasketEntryAccessor"
   ],
   "client": ["MinecraftMixin", "WorldRendererMixin"]
 }

@@ -13,9 +13,7 @@ import net.minecraft.client.render.block.model.BlockModelSlab;
 import net.minecraft.client.render.block.model.BlockModelStairs;
 import net.minecraft.client.render.item.model.ItemModelStandard;
 import net.minecraft.core.util.helper.Side;
-import packwin.winmod.client.render.BlockModelGenericSlabWool;
-import packwin.winmod.client.render.BlockModelGenericStairsWool;
-import packwin.winmod.particles.ParticleBeaconSplash;
+
 import turniplabs.halplibe.event.defs.ClientEvents;
 import turniplabs.halplibe.helper.ParticleHelper;
 import turniplabs.halplibe.util.dependency.Key;
@@ -23,6 +21,9 @@ import turniplabs.halplibe.util.dependency.Key;
 import packwin.winmod.beacon.SpawnPreview;
 import packwin.winmod.blocks.BlockModelCoffeeCrop;
 import packwin.winmod.models.BlockModelPipe;
+import packwin.winmod.client.render.BlockModelGenericSlabWool;
+import packwin.winmod.client.render.BlockModelGenericStairsWool;
+import packwin.winmod.particles.ParticleBeaconSplash;
 
 public class WMClient implements ClientModInitializer{
 	@Override
