@@ -6,6 +6,8 @@ import net.minecraft.core.block.material.Materials;
 import net.minecraft.core.block.tag.BlockTags;
 import net.minecraft.core.sound.BlockSounds;
 import net.minecraft.core.util.collection.NamespaceID;
+import packwin.winmod.beacon.BlockLogicBeacon;
+import packwin.winmod.beacon.TileEntityBeacon;
 import packwin.winmod.blocks.TileEntityPipe;
 import turniplabs.halplibe.helper.BlockBuilder;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryCategory;
@@ -23,6 +25,8 @@ public class WMBlocks {
 	public static Block<BlockLogicCropsCoffee> coffeeCrop;
 
 	public static Block<BlockLogicPipe> pipe;
+
+	public static Block<BlockLogicBeacon> beacon;
 
 	public static void register() {
 //		int startingBlockID = 12000;
@@ -65,5 +69,14 @@ public class WMBlocks {
 			.setBlockSound(BlockSounds.METAL)
 			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
 			.build("pipe", 12004, BlockLogicPipe::new);
+
+		TileEntityDispatcher.addMapping(TileEntityBeacon.class, NamespaceID.fromPool(WinMod.MOD_ID, "beacon"));
+		beacon = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(10f)
+			.setResistance(250f)
+			.setLuminance(15)
+			.setBlockSound(BlockSounds.STONE)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.build("beacon", 12005, block -> new BlockLogicBeacon(block, Materials.STONE));
 	}
 }

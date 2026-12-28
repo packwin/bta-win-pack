@@ -5,6 +5,13 @@
   "injectors": {
     "defaultRequire": 1
   },
-  "mixins": ["ItemBucketMixin", "PlayerMixin", "WorldFeatureDungeonLootMixin", "WorldFeatureLabyrinthLootMixin"],
-  "client": []
+  "mixins": [
+    "ItemBucketMixin",
+    "PlayerMixin",
+    "WorldFeatureDungeonLootMixin",
+    "WorldFeatureLabyrinthLootMixin",
+    "LevelStorageBaseMixin",
+    "SpawnerMobsMixin"
+  ],
+  "client": ["MinecraftMixin", "WorldRendererMixin"]
 }

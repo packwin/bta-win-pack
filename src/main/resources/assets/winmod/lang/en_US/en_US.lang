@@ -18,3 +18,9 @@ item.bucket.steel.coffee.name=Steel Bucket of Coffee
 
 tile.winmod.pipe.name=Pipe
 tile.winmod.pipe.desc=Transfers items between containers.
+
+tile.winmod.beacon.name=Beacon
+tile.winmod.beacon.desc=Prevents monster's from spawning in a large radius.
+
+key.winmod.preview=Toggle Spawn Preview
+gui.options.page.controls.category.winmod=WinMod

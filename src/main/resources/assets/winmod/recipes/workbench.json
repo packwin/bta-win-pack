@@ -225,5 +225,21 @@
       { "symbol": "M", "stack": { "id": "minecraft:block/mesh" } }
     ],
     "result": { "id": "winmod:block/pipe", "amount": 1 }
+  },
+  {
+    "name": "winmod:workbench/beacon",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "GDG",
+      "MNM",
+      "MMM"
+    ],
+    "symbols": [
+      { "symbol": "G", "stack":  { "id": "minecraft:block/glowstone" } },
+      { "symbol": "D", "stack":  { "id": "minecraft:block/block_diamond" } },
+      { "symbol": "M", "group": "minecraft:mossy_cobblestones" },
+      { "symbol": "N", "stack":  { "id": "minecraft:block/block_nethercoal" } }
+    ],
+    "result": { "id": "winmod:block/beacon", "amount": 1 }
   }
 ]
