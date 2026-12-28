@@ -77,6 +77,7 @@ public class WMBlocks {
 			.setLuminance(15)
 			.setBlockSound(BlockSounds.STONE)
 			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
 			.build("beacon", 12005, block -> new BlockLogicBeacon(block, Materials.STONE));
 	}
 }

@@ -19,7 +19,7 @@ import java.util.List;
 /** Client-side scan data for the beacon spawn preview. */
 public final class SpawnPreview {
 	public static final KeyBinding KEY = new KeyBinding("key.winmod.preview")
-		.bind(InputDevice.keyboard, 298); // F9
+		.setDefault(InputDevice.keyboard, 23); // I
 
 	private static final int RANGE = BeaconConfig.RANGE;
 	private static final int BELOW = BeaconConfig.BELOW;
