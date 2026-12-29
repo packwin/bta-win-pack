@@ -11,6 +11,7 @@ import net.minecraft.core.util.collection.NamespaceID;
 import packwin.winmod.beacon.BlockLogicBeacon;
 import packwin.winmod.beacon.TileEntityBeacon;
 import packwin.winmod.blocks.*;
+import packwin.winmod.seavent.TileEntitySeaVent;
 import turniplabs.halplibe.helper.BlockBuilder;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryCategory;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryPlacement;
@@ -29,6 +30,22 @@ public class WMBlocks {
 
 	public static Block<? extends BlockLogic> SLAB_WOOL;
 	public static Block<? extends BlockLogic> STAIRS_WOOL;
+
+	public static Block<? extends BlockLogic> CORAL_BLUE;
+	public static Block<? extends BlockLogic> CORAL_PINK;
+	public static Block<? extends BlockLogic> CORAL_PURPLE;
+	public static Block<? extends BlockLogic> CORAL_RED;
+	public static Block<? extends BlockLogic> CORAL_YELLOW;
+
+	public static Block<? extends BlockLogicCoralStem> CORAL_STEM;
+
+	public static Block<? extends BlockLogicSeaLantern> SEA_LANTERN;
+	public static Block<? extends BlockLogicSeaLantern> SEA_LANTERN_LIT;
+
+	public static Block<? extends BlockLogicSeagrassStill> SEAGRASS;
+	public static Block<? extends BlockLogicSeagrassFlowing> SEAGRASS_FLOWING;
+
+	public static Block<? extends BlockLogic> SEA_VENT;
 
 	public static void register() {
 //		int startingBlockID = 12000;
@@ -65,7 +82,7 @@ public class WMBlocks {
 
 		TileEntityDispatcher.addMapping(TileEntityPipe.class, NamespaceID.fromPool(WinMod.MOD_ID, "pipe"));
 		PIPE = new BlockBuilder(WinMod.MOD_ID)
-			.setHardness(1.0f)
+			.setHardness(2.0f)
 			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
 			.setTileEntity(TileEntityPipe::new)
 			.setBlockSound(BlockSounds.METAL)
@@ -101,5 +118,104 @@ public class WMBlocks {
 			.build("stairs_wool", 12007,
 				b -> new BlockLogicStairsWool(b, Blocks.WOOL))
 			.withLitInteriorSurface(true);
+
+		CORAL_BLUE = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_blue", 12008, block -> new BlockLogic(block, Materials.CACTUS));
+
+		CORAL_PINK = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_pink", 12009, block -> new BlockLogic(block, Materials.CACTUS));
+
+		CORAL_PURPLE = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_purple", 12010, block -> new BlockLogic(block, Materials.CACTUS));
+
+		CORAL_RED = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_red", 12011, block -> new BlockLogic(block, Materials.CACTUS));
+
+		CORAL_YELLOW = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_yellow", 12012, block -> new BlockLogic(block, Materials.CACTUS));
+
+		CORAL_STEM = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2.5f)
+			.setBlockSound(BlockSounds.GRASS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("coral_stem", 12013, block -> new BlockLogicCoralStem(block, Materials.CACTUS));
+
+		SEA_LANTERN = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2.5f)
+			.setLuminance(8)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setBlockSound(BlockSounds.GRASS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("sea_lantern", 12014, block -> new BlockLogicSeaLantern(block, Materials.GLASS));
+
+		SEA_LANTERN_LIT = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(2.5f)
+			.setLuminance(15)
+			.addTags(BlockTags.MINEABLE_BY_HOE)
+			.setBlockSound(BlockSounds.GRASS)
+			.build("sea_lantern_lit", 12015, block -> new BlockLogicSeaLantern(block, Materials.GLASS));
+
+		SEAGRASS = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.0f)
+			.setResistance(0.0f)
+			.setLightOpacity(Blocks.FLUID_WATER_STILL.lightBlock())
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.IS_WATER, BlockTags.PLACE_OVERWRITES, BlockTags.MINEABLE_BY_SHEARS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("seagrass", 12016,
+				block -> new BlockLogicSeagrassStill(block, SEAGRASS_FLOWING));
+
+		SEAGRASS_FLOWING = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.0f)
+			.setResistance(0.0f)
+			.setLightOpacity(Blocks.FLUID_WATER_FLOWING.lightBlock())
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.IS_WATER, BlockTags.PLACE_OVERWRITES, BlockTags.MINEABLE_BY_SHEARS, BlockTags.NOT_IN_CREATIVE_MENU)
+			.setStatParent(() -> SEAGRASS)
+			.build("seagrass_flowing", 12017,
+				block -> new BlockLogicSeagrassFlowing(block, SEAGRASS));
+
+		SEA_VENT = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(3.0f)
+			.setResistance(10.0f)
+			.setLuminance(13)
+			.setBlockSound(BlockSounds.STONE)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("sea_vent", 12018, BlockLogicSeaVent::new);
+		TileEntityDispatcher.addMapping(
+			TileEntitySeaVent.class,
+			NamespaceID.fromPool(WinMod.MOD_ID, "sea_vent")
+		);
+
+		WinMod.LOGGER.info(
+			"Seagrass logic: {}",
+			SEAGRASS.getLogic()
+		);
+
+		WinMod.LOGGER.info(
+			"Flowing seagrass logic: {}",
+			SEAGRASS_FLOWING.getLogic()
+		);
 	}
 }

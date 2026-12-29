@@ -90,3 +90,28 @@ tile.winmod.stairs.wool.white.name=White Wool Stairs
 tile.winmod.stairs.wool.white.desc=Staired wool, dyed white.
 tile.winmod.stairs.wool.yellow.name=Yellow Wool Stairs
 tile.winmod.stairs.wool.yellow.desc=Staired wool, dyed yellow.
+
+tile.winmod.coral.blue.name=Blue Coral Block
+tile.winmod.coral.blue.desc=A block of blue coloured coral.
+tile.winmod.coral.pink.name=Pink Coral Block
+tile.winmod.coral.pink.desc=A block of pink coloured coral.
+tile.winmod.coral.purple.name=Purple Coral Block
+tile.winmod.coral.purple.desc=A block of purple coloured coral.
+tile.winmod.coral.red.name=Red Coral Block
+tile.winmod.coral.red.desc=A block of red coloured coral.
+tile.winmod.coral.yellow.name=Yellow Coral Block
+tile.winmod.coral.yellow.desc=A block of yellow coloured coral.
+
+tile.winmod.coral.stem.name=Coral Stem Block
+tile.winmod.coral.stem.desc=The stem of a growing coral colony.
+
+tile.winmod.sea.lantern.name=Sea Lantern
+tile.winmod.sea.lantern.desc=A bioluminescent organism that shines in water.
+tile.winmod.sea.lantern.lit.name=Sea Lantern (lit)
+tile.winmod.sea.lantern.lit.desc=A bioluminescent organism that shines in water (lit).
+
+tile.winmod.seagrass.name=Sea Grass
+tile.winmod.seagrass.desc=Lush, growing sea grass.
+
+tile.winmod.sea.vent.name=Sea Vent
+tile.winmod.sea.vent.desc=A magmatic vent that erupts when underwater.

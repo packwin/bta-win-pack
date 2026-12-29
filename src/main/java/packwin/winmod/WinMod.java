@@ -32,10 +32,22 @@ public class WinMod implements ModInitializer {
 	}
 
 	public void afterGameStart() {
+		LOGGER.info("Seagrass logic: {}", WMBlocks.SEAGRASS.getLogic());
+		LOGGER.info("Flowing seagrass logic: {}", WMBlocks.SEAGRASS_FLOWING.getLogic());
 
+		LOGGER.info("Flowing seagrass counterpart correct: {}",
+			WMBlocks.SEAGRASS_FLOWING.getLogic().blockStill == WMBlocks.SEAGRASS);
 	}
 
 	private void registerRecipes() {
+		RecipeBuilder.addItemsToGroup(WinMod.MOD_ID, "corals",
+			WMBlocks.CORAL_BLUE,
+			WMBlocks.CORAL_PINK,
+			WMBlocks.CORAL_PURPLE,
+			WMBlocks.CORAL_RED,
+			WMBlocks.CORAL_YELLOW
+		);
+
 		DataLoader.loadRecipesFromFile("/assets/winmod/recipes/workbench.json");
 		DataLoader.loadRecipesFromFile("/assets/winmod/recipes/furnace.json");
 	}

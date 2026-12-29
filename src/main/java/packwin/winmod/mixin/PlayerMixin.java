@@ -12,10 +12,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import packwin.winmod.CoffeeDrinker;
+import packwin.winmod.ICoffeeDrinker;
 
 @Mixin(value = Player.class, remap = false)
-public abstract class PlayerMixin extends Mob implements CoffeeDrinker {
+public abstract class PlayerMixin extends Mob implements ICoffeeDrinker {
 	@Shadow
 	protected float baseSpeed;
 	@Unique

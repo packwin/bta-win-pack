@@ -498,5 +498,34 @@
     "symbols": [{"symbol": "X", "stack": {"id": "minecraft:block/wool", "meta": 15}}],
     "result": {"id": "winmod:block/stairs_wool", "amount": 6, "meta": 240},
     "group": "wool_stairs"
+  },
+  {
+    "name": "winmod:workbench/sea_lantern",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "CCC",
+      "CGC",
+      "CCC"
+    ],
+    "symbols": [
+      {"symbol": "C", "group": "winmod:corals" },
+      {"symbol": "G", "stack": { "id": "minecraft:block/glowstone" } }
+    ],
+    "result": { "id":  "winmod:block/sea_lantern", "amount":  2 }
+  },
+  {
+    "name": "winmod:workbench/sea_vent",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "B B",
+      "BSB",
+      "BMB"
+    ],
+    "symbols": [
+      {"symbol": "B", "stack": { "id": "minecraft:block/basalt" } },
+      {"symbol": "S", "stack": { "id": "minecraft:block/sulfur" } },
+      {"symbol": "M", "stack": { "id": "minecraft:block/magma" } }
+    ],
+    "result": { "id":  "winmod:block/sea_vent", "amount":  1 }
   }
 ]

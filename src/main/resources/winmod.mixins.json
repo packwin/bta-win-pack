@@ -13,7 +13,20 @@
     "LevelStorageBaseMixin",
     "SpawnerMobsMixin",
     "TileEntityBasketMixin",
-    "TileEntityBasketEntryAccessor"
+    "TileEntityBasketEntryAccessor",
+    "MobAnimalMixin",
+    "ChunkGeneratorMixin",
+    "MobWolfMixin",
+    "BlockLogicFluidFlowingMixin",
+    "MobTickMixin",
+    "EntityDataMixin",
+    "MobTickMixin"
   ],
-  "client": ["MinecraftMixin", "WorldRendererMixin"]
+  "client": [
+    "MinecraftMixin",
+    "WorldRendererMixin",
+    "BabyHeadMixin",
+    "ChunkRendererMultiDrawMixin",
+    "BlockModelFluidMixin"
+  ]
 }
