@@ -20,7 +20,8 @@
     "MobWolfMixin",
     "BlockLogicFluidFlowingMixin",
     "MobTickMixin",
-    "EntityDataMixin"
+    "EntityDataMixin",
+    "NetworkManagerMixin"
   ],
   "client": [
     "MinecraftMixin",

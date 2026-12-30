@@ -45,7 +45,7 @@ public final class WinModConfig {
 					oceanFeatures = true
 
 					# Add coffee buckets to dungeons and coffee beans to labyrinths.
-					coffeeLootSpawns = true
+					coffeeLootSpawns = false
 
 					# Enable breeding, baby animals, persistent animals and custom herd spawning.
 					# When false, vanilla BTA spawning and despawning are restored.
