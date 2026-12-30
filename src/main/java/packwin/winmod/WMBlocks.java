@@ -164,8 +164,9 @@ public class WMBlocks {
 			.build("coral_yellow", 12012, block -> new BlockLogic(block, Materials.CACTUS));
 
 		CORAL_STEM = new BlockBuilder(WinMod.MOD_ID)
-			.setHardness(2.5f)
-			.setBlockSound(BlockSounds.GRASS)
+			.setHardness(2.0f)
+			.setBlockSound(BlockSounds.STONE)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
 			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
 			.build("coral_stem", 12013, block -> new BlockLogicCoralStem(block, Materials.CACTUS));
 

@@ -633,5 +633,22 @@
       { "symbol": "G", "stack": { "id": "minecraft:block/gravel" } }
     ],
     "result": { "id":  "winmod:block/dirt_coarse", "amount":  4 }
+  },
+  {
+    "name": "winmod:workbench/lime_dye_from_algae",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "symbols": [
+      { "symbol": "A", "stack": { "id": "minecraft:block/algae" } }
+    ],
+    "result": {
+      "id": "minecraft:item/dye",
+      "amount": 2,
+      "meta": 10
+    }
   }
 ]

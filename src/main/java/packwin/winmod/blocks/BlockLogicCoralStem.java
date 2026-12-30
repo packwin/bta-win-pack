@@ -3,12 +3,16 @@ package packwin.winmod.blocks;
 import java.util.Random;
 import net.minecraft.core.block.Block;
 import net.minecraft.core.block.BlockLogic;
+import net.minecraft.core.block.entity.TileEntity;
 import net.minecraft.core.block.material.Material;
 import net.minecraft.core.block.material.Materials;
+import net.minecraft.core.enums.EnumDropCause;
+import net.minecraft.core.item.ItemStack;
 import net.minecraft.core.world.World;
 import net.minecraft.core.world.pos.TilePos;
 import net.minecraft.core.world.pos.TilePosc;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 import packwin.winmod.WMBlocks;
 
 public class BlockLogicCoralStem extends BlockLogic {
@@ -39,5 +43,21 @@ public class BlockLogicCoralStem extends BlockLogic {
 		};
 
 		world.setBlockTypeNotify(target, corals[rand.nextInt(corals.length)]);
+	}
+
+	@Override
+	public ItemStack[] getBreakResult(
+		@NotNull World world,
+		@NotNull EnumDropCause dropCause,
+		int data,
+		@Nullable TileEntity tileEntity) {
+
+		if (dropCause == EnumDropCause.PICK_BLOCK
+			|| dropCause == EnumDropCause.SILK_TOUCH) {
+
+			return new ItemStack[]{new ItemStack(this)};
+		}
+
+		return null;
 	}
 }
