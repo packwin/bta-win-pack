@@ -2,12 +2,9 @@ package packwin.winmod.mixin;
 
 import net.minecraft.core.WeightedRandomBag;
 import net.minecraft.core.WeightedRandomLootObject;
-import net.minecraft.core.item.ItemBucket;
-import net.minecraft.core.item.Items;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import packwin.winmod.WMBlocks;
-import packwin.winmod.WMItems;
 
 import net.minecraft.core.item.ItemStack;
 import net.minecraft.core.world.generate.feature.WorldFeatureDungeon;

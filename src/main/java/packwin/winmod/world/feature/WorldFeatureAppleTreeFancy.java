@@ -53,10 +53,10 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 		this.rnd = new Random();
 		this.height = 0;
 		this.trunkHeightScale = 0.6;
-		this.branchDensity = (double) 1.0F;
+		this.branchDensity = 1.0F;
 		this.branchSlope = 0.4;
-		this.widthScale = (double) 1.0F;
-		this.foliageDensity = (double) 1.0F;
+		this.widthScale = 1.0F;
+		this.foliageDensity = 1.0F;
 		this.trunkWidth = 1;
 		this.heightVariance = 12;
 		this.foliageHeight = 4;
@@ -71,7 +71,7 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 			this.trunkHeight = this.height - 1;
 		}
 
-		int numOfClustersPerY = (int) (1.4 + Math.pow(this.foliageDensity * (double) this.height / (double) 13.0F, (double) 2.0F));
+		int numOfClustersPerY = (int) (1.4 + Math.pow(this.foliageDensity * (double) this.height / (double) 13.0F, 2.0F));
 		if (numOfClustersPerY < 1) {
 			numOfClustersPerY = 1;
 		}
@@ -93,7 +93,7 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 				--yEnd;
 				--y;
 			} else {
-				double offset = (double) 0.5F;
+				double offset = 0.5F;
 
 				for (int i = 0; i < numOfClustersPerY; ++i) {
 					double r = this.widthScale * (double) shapeFac * ((double) this.rnd.nextFloat() + 0.328);
@@ -104,7 +104,7 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 					int[] branchTopOfTree = new int[]{x, yEnd + this.foliageHeight, z};
 					if (this.distToMat(branchEnd, branchTopOfTree) == -1) {
 						int[] branchStart = new int[]{this.origin[0], this.origin[1], this.origin[2]};
-						double dist = Math.sqrt(Math.pow((double) Math.abs(this.origin[0] - branchEnd[0]), (double) 2.0F) + Math.pow((double) Math.abs(this.origin[2] - branchEnd[2]), (double) 2.0F));
+						double dist = Math.sqrt(Math.pow(Math.abs(this.origin[0] - branchEnd[0]), 2.0F) + Math.pow(Math.abs(this.origin[2] - branchEnd[2]), 2.0F));
 						if ((double) branchEnd[1] - dist * this.branchSlope > (double) topY) {
 							branchStart[1] = topY;
 						} else {
@@ -172,7 +172,7 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 			} else if (Math.abs(adj) >= radius) {
 				dist = 0.0F;
 			} else {
-				dist = (float) Math.sqrt(Math.pow((double) Math.abs(radius), (double) 2.0F) - Math.pow((double) Math.abs(adj), (double) 2.0F));
+				dist = (float) Math.sqrt(Math.pow(Math.abs(radius), 2.0F) - Math.pow(Math.abs(adj), 2.0F));
 			}
 
 			dist *= 0.5F;
@@ -254,14 +254,8 @@ public class WorldFeatureAppleTreeFancy extends WorldFeature {
 		int[] endPos = new int[]{x, maxY, z};
 		this.makeBranch(startPos, endPos, this.logID);
 		if (this.trunkWidth == 2) {
-			int var10002 = startPos[0]++;
-			var10002 = endPos[0]++;
 			this.makeBranch(startPos, endPos, this.logID);
-			var10002 = startPos[2]++;
-			var10002 = endPos[2]++;
 			this.makeBranch(startPos, endPos, this.logID);
-			var10002 = startPos[0]--;
-			var10002 = endPos[0]--;
 			this.makeBranch(startPos, endPos, this.logID);
 		}
 

@@ -28,7 +28,6 @@ public class BlockLogicLeavesAppleFlowering
 	BlockLogic.MatcherDataEquivalency.Masked {
 
 	public static final int MASK_GROWTH_DATA = 240;
-	public static final int MAX_GROWTH_STATE = 1;
 
 	public BlockLogicLeavesAppleFlowering(
 		@NotNull Block<?> block) {
@@ -77,7 +76,7 @@ public class BlockLogicLeavesAppleFlowering
 
 		world.setBlockDataNotify(tilePos, setGrowthRate(meta, 0));
 
-		world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, (long) this.tickDelay());
+		world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, this.tickDelay());
 
 		return true;
 	}
@@ -102,14 +101,14 @@ public class BlockLogicLeavesAppleFlowering
 
 				world.setBlockDataNotify(tilePos, setGrowthRate(meta, 1));
 
-				world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, (long) this.tickDelay());
+				world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, this.tickDelay());
 			}
 
 		} else if (growthRate > 0) {
 
 			world.setBlockDataNotify(tilePos, meta & 15);
 
-			world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, (long) this.tickDelay());
+			world.scheduleBlockUpdate(tilePos, WMBlocks.LEAVES_APPLE_FLOWERING, this.tickDelay());
 		}
 	}
 

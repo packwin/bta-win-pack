@@ -58,7 +58,7 @@ public class BlockModelGenericLeavesAppleFlowering
 			0.0, 0.0, 0.0,
 			metadata,
 			lightIndex,
-			(BlockColor) BlockColorDispatcher
+			BlockColorDispatcher
 				.getInstance()
 				.getDispatch(this.block)
 		);

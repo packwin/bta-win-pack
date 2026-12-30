@@ -27,6 +27,7 @@
     "WorldRendererMixin",
     "BabyHeadMixin",
     "ChunkRendererMultiDrawMixin",
-    "BlockModelFluidMixin"
+    "BlockModelFluidMixin",
+    "PlayerLocalMixin"
   ]
 }

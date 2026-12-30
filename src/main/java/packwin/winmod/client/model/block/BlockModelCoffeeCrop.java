@@ -4,6 +4,7 @@ import net.minecraft.client.render.block.model.BlockModelDispatcher;
 import net.minecraft.client.render.block.model.generic.BlockModelGeneric;
 import net.minecraft.core.block.Block;
 import net.minecraft.core.block.BlockLogic;
+import org.jetbrains.annotations.NotNull;
 import org.useless.dragonfly.models.block.StaticBlockModel;
 
 public class BlockModelCoffeeCrop<T extends BlockLogic> extends BlockModelGeneric<T> {
@@ -17,7 +18,7 @@ public class BlockModelCoffeeCrop<T extends BlockLogic> extends BlockModelGeneri
 	}
 
 	@Override
-	public StaticBlockModel getModelFromData(int data) {
+	public @NotNull StaticBlockModel getModelFromData(int data) {
 		return stages[Math.min(data, stages.length - 1)];
 	}
 }

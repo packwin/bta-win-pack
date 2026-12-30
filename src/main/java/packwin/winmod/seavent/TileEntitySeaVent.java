@@ -5,6 +5,7 @@ import com.mojang.nbt.tags.CompoundTag;
 import net.minecraft.core.block.entity.TileEntity;
 import net.minecraft.core.block.tag.BlockTags;
 import net.minecraft.core.entity.Entity;
+import net.minecraft.core.entity.player.Player;
 import net.minecraft.core.world.pos.TilePos;
 
 import org.jetbrains.annotations.NotNull;
@@ -15,10 +16,10 @@ import packwin.winmod.WMBlocks;
 public class TileEntitySeaVent extends TileEntity {
 
 	public static final int MAX_HEIGHT = 12;
-	private static final int SCAN_INTERVAL = 10;
+	public static final double LIFT_STRENGTH = 0.06;
+	public static final double MAX_UPWARD_SPEED = 0.3;
 
-	private static final double LIFT_STRENGTH = 0.06;
-	private static final double MAX_UPWARD_SPEED = 0.3;
+	private static final int SCAN_INTERVAL = 10;
 
 	private int columnHeight = 0;
 	private int scanTimer = 0;
@@ -48,9 +49,11 @@ public class TileEntitySeaVent extends TileEntity {
 		TilePos pos = new TilePos();
 
 		for (int i = 1; i <= MAX_HEIGHT; i++) {
-			pos.x = tilePos.x();
-			pos.y = tilePos.y() + i;
-			pos.z = tilePos.z();
+			pos.set(
+				tilePos.x(),
+				tilePos.y() + i,
+				tilePos.z()
+			);
 
 			if (!pos.inBounds(worldObj)) {
 				return i - 1;
@@ -95,6 +98,9 @@ public class TileEntitySeaVent extends TileEntity {
 		for (Entity entity : worldObj.getEntitiesWithinAABB(
 			Entity.class, area
 		)) {
+			// Players are handled by PlayerLocalMixin.
+			if (entity instanceof Player) continue;
+
 			if (entity.removed) continue;
 			if (entity.hasNoPhysics()) continue;
 			if (!entity.isInWater()) continue;

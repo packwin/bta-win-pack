@@ -34,7 +34,7 @@ public class BlockModelSeagrass<T extends BlockLogicFluid>
 			block, stillTexture, flowingTexture
 		);
 
-		this.plantModel = new BlockModelCrossedSquares<T>(block) {
+		this.plantModel = new BlockModelCrossedSquares<>(block) {
 			@Override
 			public int getStandaloneTintColor(int metadata) {
 				return 0xFFFFFFFF;

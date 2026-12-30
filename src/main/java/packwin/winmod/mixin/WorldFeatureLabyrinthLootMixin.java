@@ -3,7 +3,6 @@ package packwin.winmod.mixin;
 import net.minecraft.core.WeightedRandomBag;
 import net.minecraft.core.WeightedRandomLootObject;
 import net.minecraft.core.item.ItemStack;
-import net.minecraft.core.world.generate.feature.WorldFeatureDungeon;
 import net.minecraft.core.world.generate.feature.WorldFeatureLabyrinth;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -11,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import packwin.winmod.WMBlocks;
-import packwin.winmod.WMItems;
 
 @Mixin(value = WorldFeatureLabyrinth.class, remap = false)
 public abstract class WorldFeatureLabyrinthLootMixin {
