@@ -47,6 +47,12 @@ public class WMBlocks {
 
 	public static Block<? extends BlockLogic> SEA_VENT;
 
+	public static Block<? extends BlockLogic> BRICKS_MUD;
+	public static Block<? extends BlockLogicSlab> SLAB_BRICKS_MUD;
+	public static Block<? extends BlockLogicStairs> STAIRS_BRICKS_MUD;
+
+	public static Block<? extends BlockLogic> DIRT_COARSE;
+
 	public static void register() {
 //		int startingBlockID = 12000;
 
@@ -208,14 +214,42 @@ public class WMBlocks {
 			NamespaceID.fromPool(WinMod.MOD_ID, "sea_vent")
 		);
 
-		WinMod.LOGGER.info(
-			"Seagrass logic: {}",
-			SEAGRASS.getLogic()
-		);
+		BRICKS_MUD = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(1.75f)
+			.setResistance(7.0f)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setBlockSound(BlockSounds.STONE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("bricks_mud", 12019, block -> new BlockLogic(block, Materials.STONE));
 
-		WinMod.LOGGER.info(
-			"Flowing seagrass logic: {}",
-			SEAGRASS_FLOWING.getLogic()
-		);
+		SLAB_BRICKS_MUD = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(1.75f)
+			.setResistance(7.0f)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setBlockSound(BlockSounds.STONE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("slab_bricks_mud", 12020, block -> new BlockLogicSlab(block, BRICKS_MUD));
+
+		STAIRS_BRICKS_MUD = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(1.75f)
+			.setResistance(7.0f)
+			.addTags(BlockTags.MINEABLE_BY_PICKAXE)
+			.setBlockSound(BlockSounds.STONE)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("stairs_bricks_mud", 12021, block -> new BlockLogicStairs(block, BRICKS_MUD));
+
+		DIRT_COARSE = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.625f)
+			.setResistance(1.0f)
+			.addTags(
+				BlockTags.MINEABLE_BY_SHOVEL,
+				BlockTags.GROWS_FLOWERS,
+				BlockTags.GROWS_SUGAR_CANE,
+				BlockTags.GROWS_TREES,
+				BlockTags.CAVES_CUT_THROUGH
+			)
+			.setBlockSound(BlockSounds.GRAVEL)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("dirt_coarse", 12022, block -> new BlockLogic(block, Materials.DIRT));
 	}
 }

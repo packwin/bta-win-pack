@@ -115,3 +115,13 @@ tile.winmod.seagrass.desc=Lush, growing sea grass.
 
 tile.winmod.sea.vent.name=Sea Vent
 tile.winmod.sea.vent.desc=A magmatic vent that erupts when underwater.
+
+tile.winmod.bricks.mud.name=Mud Bricks
+tile.winmod.bricks.mud.desc=Stacked bricks of baked mud.
+tile.winmod.stairs.bricks.mud.name=Mud Brick Stairs
+tile.winmod.stairs.bricks.mud.desc=Mud brick block used for rapid vertical movement.
+tile.winmod.slab.bricks.mud.name=Mud Brick Slab
+tile.winmod.slab.bricks.mud.desc=A slab of mud bricks.
+
+tile.winmod.dirt.coarse.name=Coarse Dirt
+tile.winmod.dirt.coarse.desc=Infertile dirt incapable of growing grass.

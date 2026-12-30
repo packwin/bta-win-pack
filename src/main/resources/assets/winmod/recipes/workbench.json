@@ -12,7 +12,7 @@
     "result": { "id": "winmod:block/thatch", "amount": 2 }
   },
   {
-    "name": "winmod:workbench/slab_thatch",
+    "name": "winmod:workbench/thatch_slab",
     "type": "minecraft:crafting/shaped",
     "pattern": [
       "HHH"
@@ -23,7 +23,7 @@
     "result": { "id": "winmod:block/slab_thatch", "amount": 6 }
   },
   {
-    "name": "winmod:workbench/stairs_thatch",
+    "name": "winmod:workbench/thatch_stairs",
     "type": "minecraft:crafting/shaped",
     "pattern": [
       "H  ",
@@ -522,10 +522,116 @@
       "BMB"
     ],
     "symbols": [
-      {"symbol": "B", "stack": { "id": "minecraft:block/basalt" } },
-      {"symbol": "S", "stack": { "id": "minecraft:block/sulfur" } },
-      {"symbol": "M", "stack": { "id": "minecraft:block/magma" } }
+      { "symbol": "B", "stack": { "id": "minecraft:block/basalt" } },
+      { "symbol": "S", "stack": { "id": "minecraft:block/sulfur" } },
+      { "symbol": "M", "stack": { "id": "minecraft:block/magma" } }
     ],
     "result": { "id":  "winmod:block/sea_vent", "amount":  1 }
+  },
+  {
+    "name": "winmod:workbench/mud_bricks",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "MB",
+      "BM"
+    ],
+    "symbols": [
+      { "symbol": "B", "stack": { "id": "minecraft:block/mud_baked" } },
+      { "symbol": "M", "stack": { "id": "minecraft:block/mud" } }
+    ],
+    "result": { "id":  "winmod:block/bricks_mud", "amount":  4 }
+  },
+  {
+    "name": "winmod:workbench/mud_bricks_stairs",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "B  ",
+      "BB ",
+      "BBB"
+    ],
+    "symbols": [
+      { "symbol": "B", "stack": { "id": "winmod:block/bricks_mud" } }
+    ],
+    "result": { "id":  "winmod:block/stairs_bricks_mud", "amount":  6 }
+  },
+  {
+    "name": "winmod:workbench/mud_bricks_slab",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "BBB"
+    ],
+    "symbols": [
+      { "symbol": "B", "stack": { "id": "winmod:block/bricks_mud" } }
+    ],
+    "result": { "id":  "winmod:block/slab_bricks_mud", "amount":  6 }
+  },
+  {
+    "name": "winmod:workbench/mud_from_iron_bucket",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "DDD",
+      "DWD",
+      "DDD"
+    ],
+    "symbols": [
+      { "symbol": "D", "stack": { "id": "minecraft:block/dirt" } },
+      {
+        "symbol": "W",
+        "stack": {
+          "id": "minecraft:item/bucket_iron",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "minecraft:water"
+            }
+          }
+        }
+      }
+    ],
+    "result": {
+      "id": "minecraft:block/mud",
+      "amount": 8
+    }
+  },
+  {
+    "name": "winmod:workbench/mud_from_steel_bucket",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "DDD",
+      "DWD",
+      "DDD"
+    ],
+    "symbols": [
+      { "symbol": "D", "stack": { "id": "minecraft:block/dirt" } },
+      {
+        "symbol": "W",
+        "stack": {
+          "id": "minecraft:item/bucket_steel",
+          "tag": {
+            "State": {
+              "type": "TAG_String",
+              "value": "minecraft:water"
+            }
+          }
+        }
+      }
+    ],
+    "result": {
+      "id": "minecraft:block/mud",
+      "amount": 8
+    }
+  },
+  {
+    "name": "winmod:workbench/coarse_dirt",
+    "type": "minecraft:crafting/shaped",
+    "pattern": [
+      "DG",
+      "GD"
+    ],
+    "symbols": [
+      { "symbol": "D", "stack": { "id": "minecraft:block/dirt" } },
+      { "symbol": "G", "stack": { "id": "minecraft:block/gravel" } }
+    ],
+    "result": { "id":  "winmod:block/dirt_coarse", "amount":  4 }
   }
 ]

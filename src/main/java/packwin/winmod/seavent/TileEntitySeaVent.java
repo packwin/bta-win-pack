@@ -14,7 +14,7 @@ import packwin.winmod.WMBlocks;
 
 public class TileEntitySeaVent extends TileEntity {
 
-	public static final int MAX_HEIGHT = 6;
+	public static final int MAX_HEIGHT = 12;
 	private static final int SCAN_INTERVAL = 10;
 
 	private static final double LIFT_STRENGTH = 0.06;

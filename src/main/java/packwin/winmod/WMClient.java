@@ -93,6 +93,22 @@ public class WMClient implements ClientModInitializer{
 					.setAllTextures("winmod:block/seavent_side")
 					.setTex("winmod:block/seavent_top", Side.TOP)
 				);
+
+				dispatcher.addDispatch(WMBlocks.BRICKS_MUD, new BlockModelStandard<>(WMBlocks.BRICKS_MUD)
+					.setAllTextures("winmod:block/bricks_mud")
+				);
+
+				dispatcher.addDispatch(WMBlocks.SLAB_BRICKS_MUD, new BlockModelSlab<>(WMBlocks.SLAB_BRICKS_MUD)
+						.setAllTextures("winmod:block/bricks_mud")
+				);
+
+				dispatcher.addDispatch(WMBlocks.STAIRS_BRICKS_MUD, new BlockModelStairs<>(WMBlocks.STAIRS_BRICKS_MUD)
+					.setAllTextures("winmod:block/bricks_mud")
+				);
+
+				dispatcher.addDispatch(WMBlocks.DIRT_COARSE, new BlockModelStandard<>(WMBlocks.DIRT_COARSE)
+					.setAllTextures("minecraft:dirt")
+				);
 		});
 
 		ClientEvents.ITEM_MODEL_RELOAD.listen(Key.of(WinMod.MOD_ID), dispatcher -> {

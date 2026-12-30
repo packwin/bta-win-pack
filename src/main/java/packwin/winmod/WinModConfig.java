@@ -49,7 +49,7 @@ public final class WinModConfig {
 
 					# Enable breeding, baby animals, persistent animals and custom herd spawning.
 					# When false, vanilla BTA spawning and despawning are restored.
-					breedingBackport = true
+					breedingBackport = false
 					""", StandardOpenOption.CREATE_NEW);
 			}
 

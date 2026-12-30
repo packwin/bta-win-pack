@@ -31,13 +31,7 @@ public class WinMod implements ModInitializer {
 		WMItems.register();
 	}
 
-	public void afterGameStart() {
-		LOGGER.info("Seagrass logic: {}", WMBlocks.SEAGRASS.getLogic());
-		LOGGER.info("Flowing seagrass logic: {}", WMBlocks.SEAGRASS_FLOWING.getLogic());
-
-		LOGGER.info("Flowing seagrass counterpart correct: {}",
-			WMBlocks.SEAGRASS_FLOWING.getLogic().blockStill == WMBlocks.SEAGRASS);
-	}
+	public void afterGameStart() {	}
 
 	private void registerRecipes() {
 		RecipeBuilder.addItemsToGroup(WinMod.MOD_ID, "corals",
