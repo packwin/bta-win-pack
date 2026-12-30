@@ -17,6 +17,7 @@ import net.minecraft.core.world.generate.chunk.ChunkGenerator;
 import org.spongepowered.asm.mixin.*;
 import org.spongepowered.asm.mixin.injection.*;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import packwin.winmod.WinModConfig;
 import packwin.winmod.animals.PersistentAnimals;
 import packwin.winmod.world.AquaticWorldGeneration;
 
@@ -29,7 +30,7 @@ public abstract class ChunkGeneratorMixin {
 
 	@Inject(method = "decorate", at = @At("TAIL"))
 	private void winmod$spawnHerd(Chunk chunk, CallbackInfo ci) {
-		if (world.isClientSide) return;
+		if (world.isClientSide || !WinModConfig.BREEDING_BACKPORT) return;
 
 		Random random = chunk.getChunkRandom(0x57494E4D4F44L);
 
@@ -97,7 +98,7 @@ public abstract class ChunkGeneratorMixin {
 
 	@Inject(method = "decorate", at = @At("TAIL"))
 	private void winmod$generateAquaticFeatures(Chunk chunk, CallbackInfo ci) {
-		if (world.isClientSide) return;
+		if (world.isClientSide || !WinModConfig.OCEAN_FEATURES) return;
 
 		Random random = chunk.getChunkRandom(0x41515541544943L);
 

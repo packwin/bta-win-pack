@@ -1,6 +1,7 @@
 {
   "required": true,
   "package": "packwin.winmod.mixin",
+  "plugin": "packwin.winmod.mixin.WinModMixinPlugin",
   "compatibilityLevel": "JAVA_${java}",
   "injectors": {
     "defaultRequire": 1
@@ -19,8 +20,7 @@
     "MobWolfMixin",
     "BlockLogicFluidFlowingMixin",
     "MobTickMixin",
-    "EntityDataMixin",
-    "MobTickMixin"
+    "EntityDataMixin"
   ],
   "client": [
     "MinecraftMixin",
