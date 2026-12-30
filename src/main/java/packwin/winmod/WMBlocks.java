@@ -53,6 +53,9 @@ public class WMBlocks {
 
 	public static Block<? extends BlockLogic> DIRT_COARSE;
 
+	public static Block<? extends BlockLogic> SAPLING_APPLE;
+	public static Block<? extends BlockLogic> LEAVES_APPLE_FLOWERING;
+
 	public static void register() {
 //		int startingBlockID = 12000;
 
@@ -251,5 +254,20 @@ public class WMBlocks {
 			.setBlockSound(BlockSounds.GRAVEL)
 			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
 			.build("dirt_coarse", 12022, block -> new BlockLogic(block, Materials.DIRT));
+
+		SAPLING_APPLE = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.0f)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.BROKEN_BY_FLUIDS, BlockTags.PLANTABLE_IN_JAR)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("sapling_apple", 12023, BlockLogicSaplingApple::new);
+
+		LEAVES_APPLE_FLOWERING = new BlockBuilder(WinMod.MOD_ID)
+			.setHardness(0.2f)
+			.setLightOpacity(1)
+			.setBlockSound(BlockSounds.GRASS)
+			.addTags(BlockTags.MINEABLE_BY_AXE, BlockTags.MINEABLE_BY_HOE, BlockTags.MINEABLE_BY_SWORD, BlockTags.MINEABLE_BY_SHEARS)
+			.setCreativeInventoryPlacement(new CreativeInventoryPlacement.Category(CreativeInventoryCategory.MISCELLANEOUS))
+			.build("leaves_apple_flowering", 12024, BlockLogicLeavesAppleFlowering::new);
 	}
 }

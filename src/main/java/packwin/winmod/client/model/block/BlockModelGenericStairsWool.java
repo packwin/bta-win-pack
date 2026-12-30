@@ -1,4 +1,4 @@
-package packwin.winmod.client.render;
+package packwin.winmod.client.model.block;
 
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;

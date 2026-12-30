@@ -1,4 +1,4 @@
-package packwin.winmod.blocks;
+package packwin.winmod.client.model.block;
 
 import net.minecraft.client.render.block.model.BlockModelDispatcher;
 import net.minecraft.client.render.block.model.generic.BlockModelGeneric;

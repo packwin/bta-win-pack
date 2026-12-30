@@ -12,7 +12,7 @@ import net.minecraft.core.world.pos.TilePos;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-import packwin.winmod.models.BlockModelSeagrass;
+import packwin.winmod.client.model.block.BlockModelSeagrass;
 
 @Mixin(value = ChunkRendererMultiDraw.class, remap = false)
 public abstract class ChunkRendererMultiDrawMixin {

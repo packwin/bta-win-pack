@@ -125,3 +125,9 @@ tile.winmod.slab.bricks.mud.desc=A slab of mud bricks.
 
 tile.winmod.dirt.coarse.name=Coarse Dirt
 tile.winmod.dirt.coarse.desc=Infertile dirt incapable of growing grass.
+
+tile.winmod.sapling.apple.name=Apple Tree Sapling
+tile.winmod.sapling.apple.desc=Plant to grow an apple tree.
+
+tile.winmod.leaves.apple.flowering.name=Flowering Apple Leaves
+tile.winmod.leaves.apple.flowering.desc=Leaves from a apple tree that are budding with fruit.

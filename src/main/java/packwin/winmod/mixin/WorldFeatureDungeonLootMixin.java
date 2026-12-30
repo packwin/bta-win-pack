@@ -6,6 +6,7 @@ import net.minecraft.core.item.ItemBucket;
 import net.minecraft.core.item.Items;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import packwin.winmod.WMBlocks;
 import packwin.winmod.WMItems;
 
 import net.minecraft.core.item.ItemStack;
@@ -23,6 +24,7 @@ public abstract class WorldFeatureDungeonLootMixin {
 	@Inject(method = "<init>", at = @At("TAIL"))
 	private void winmod$addLoot(CallbackInfo ci) {
 		//chestLoot.addEntry(new WeightedRandomLootObject(new ItemStack(WMItems.COFFEE_BEANS), 1, 2), 50.0F);
-		chestLoot.addEntry(new WeightedRandomLootObject(ItemBucket.createItemStack(Items.BUCKET_IRON, WMItems.STATE_COFFEE, 1), 1, 1), 50.0f);
+		//chestLoot.addEntry(new WeightedRandomLootObject(ItemBucket.createItemStack(Items.BUCKET_IRON, WMItems.STATE_COFFEE, 1), 1, 1), 50.0f);
+		chestLoot.addEntry(new WeightedRandomLootObject(new ItemStack((WMBlocks.SAPLING_APPLE)), 1, 2), 40.0f);
 	}
 }

@@ -1,4 +1,4 @@
-package packwin.winmod.models;
+package packwin.winmod.client.model.block;
 
 import net.minecraft.client.render.block.model.generic.BlockModelGenericRotatable;
 import net.minecraft.client.render.tessellator.TessellatorGeneral;
