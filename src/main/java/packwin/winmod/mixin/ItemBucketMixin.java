@@ -27,7 +27,7 @@ public abstract class ItemBucketMixin {
 
 		player.eatFood(itemStack);
 		world.playSoundAtEntity(player, player, "random.bite", 0.5f, 1.1f);
-		((ICoffeeDrinker) player).winmod$startCoffeeBuff(20 * 300);
+		((ICoffeeDrinker) player).winmod$startCoffeeBuff(20 * 150);
 		cir.setReturnValue(((ItemBucket) (Object) this).getContainerItemStack(itemStack));
 	}
 

@@ -44,8 +44,8 @@ public final class WinModConfig {
 					# Generate coral reefs, sea vents and seagrass (including inland water).
 					oceanFeatures = true
 
-					# Add coffee buckets to dungeons and coffee beans to labyrinths.
-					coffeeLootSpawns = false
+					# Add coffee-related loot to dungeons and coffee beans to labyrinths.
+					coffeeLootSpawns = true
 
 					# Enable breeding, baby animals, persistent animals and custom herd spawning.
 					# When false, vanilla BTA spawning and despawning are restored.

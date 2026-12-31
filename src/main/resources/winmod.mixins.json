@@ -21,7 +21,8 @@
     "BlockLogicFluidFlowingMixin",
     "MobTickMixin",
     "EntityDataMixin",
-    "NetworkManagerMixin"
+    "NetworkManagerMixin",
+    "PlayerListMixin"
   ],
   "client": [
     "MinecraftMixin",
@@ -29,6 +30,12 @@
     "BabyHeadMixin",
     "ChunkRendererMultiDrawMixin",
     "BlockModelFluidMixin",
-    "PlayerLocalMixin"
+    "PlayerLocalMixin",
+    "EntityBoatClientMixin",
+    "PacketHandlerClientMixin"
+  ],
+  "server": [
+    "EntityBoatServerMixin",
+    "PacketHandlerServerMixin"
   ]
 }
