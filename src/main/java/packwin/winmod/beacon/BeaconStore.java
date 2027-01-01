@@ -1,18 +1,17 @@
 package packwin.winmod.beacon;
 
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Map;
-import java.util.Set;
+import java.util.*;
 
 import com.mojang.nbt.tags.CompoundTag;
 import com.mojang.nbt.tags.Tag;
 import net.minecraft.core.entity.Entity;
 import net.minecraft.core.world.World;
+import net.minecraft.core.world.pos.ChunkPos;
 import net.minecraft.core.world.pos.TilePos;
 import net.minecraft.core.block.Block;
 import net.minecraft.core.block.BlockLogicSlab;
 import net.minecraft.core.block.BlockLogicStairs;
+import packwin.winmod.WMBlocks;
 
 /**
  * Every beacon position, per dimension. Saved with the world, so chunks need not be loaded.
@@ -53,28 +52,53 @@ public final class BeaconStore {
 
 	public static boolean isProtected(World world, Entity entity) {
 		int lowestBeacon = Integer.MAX_VALUE;
-		for (Map.Entry<Pos, Integer> entry : get(world.dimension.id).entrySet()) {
+
+		Iterator<Map.Entry<Pos, Integer>> iterator =
+			get(world.dimension.id).entrySet().iterator();
+
+		while (iterator.hasNext()) {
+			Map.Entry<Pos, Integer> entry = iterator.next();
 			Pos p = entry.getKey();
+
+			// Only validate beacons in loaded chunks.
+			if (world.getChunkProvider().chunkExists(new ChunkPos(p.x >> 4, p.z >> 4))) {
+				TilePos pos = new TilePos(p.x, p.y, p.z);
+
+				// Remove ghost beacons.
+				if (world.getBlockType(pos) != WMBlocks.BEACON) {
+					iterator.remove();
+					continue;
+				}
+			}
+
 			int radius = entry.getValue();
+
 			if (Math.abs(entity.y - p.y) > radius) continue;
+
 			double dx = entity.x - (p.x + 0.5);
 			double dz = entity.z - (p.z + 0.5);
+
 			if (dx * dx + dz * dz > radius * radius) continue;
 
 			lowestBeacon = Math.min(lowestBeacon, p.y);
 		}
+
 		if (lowestBeacon == Integer.MAX_VALUE) return false;
 
 		int x = (int) Math.floor(entity.x);
 		int z = (int) Math.floor(entity.z);
 
-		// Start check from the surface or a lower beacon, whichever costs less to reach from
 		int top = Math.min(surfaceY(world, x, z), lowestBeacon);
 
 		int blocks = 0;
+
 		for (int y = (int) Math.floor(entity.y); y < top; y++) {
-			if (isSurface(world, x, y, z) && ++blocks > BeaconConfig.PENETRATION_DEPTH) return false;
+			if (isSurface(world, x, y, z)
+				&& ++blocks > BeaconConfig.PENETRATION_DEPTH) {
+				return false;
+			}
 		}
+
 		return true;
 	}
 

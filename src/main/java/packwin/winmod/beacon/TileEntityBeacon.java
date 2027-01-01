@@ -1,11 +1,8 @@
 package packwin.winmod.beacon;
 
 import com.mojang.nbt.tags.CompoundTag;
-
 import net.minecraft.core.block.entity.TileEntity;
-
 import packwin.winmod.WMBlocks;
-
 import org.jetbrains.annotations.NotNull;
 
 public class TileEntityBeacon extends TileEntity {
@@ -15,7 +12,21 @@ public class TileEntityBeacon extends TileEntity {
 	public void tick() {
 		super.tick();
 
-		if (worldObj != null && worldObj.getWorldTime() % 5 == 0) {
+		if (worldObj == null) return;
+
+		// Ensure the beacon still exists before doing anything.
+		if (worldObj.getBlockType(tilePos) != WMBlocks.BEACON) {
+			BeaconStore.remove(
+				worldObj,
+				tilePos.x(),
+				tilePos.y(),
+				tilePos.z()
+			);
+			return;
+		}
+
+		// Beacon particles.
+		if (worldObj.getWorldTime() % 5 == 0) {
 			worldObj.spawnParticle(
 				"winmod_beacon_splash",
 				tilePos.x() + 0.2 + worldObj.rand.nextDouble() * 0.6,
@@ -28,11 +39,23 @@ public class TileEntityBeacon extends TileEntity {
 				false
 			);
 		}
-		if (worldObj == null || worldObj.isClientSide) return;
-		if (worldObj.getBlockType(tilePos) != WMBlocks.BEACON) return;
 
-		BeaconStore.add(worldObj, tilePos.x(), tilePos.y(), tilePos.z()); // only adds if missing
-		radius = BeaconStore.getRadius(worldObj, tilePos.x(), tilePos.y(), tilePos.z());
+		// Server-side beacon mechanics.
+		if (worldObj.isClientSide) return;
+
+		BeaconStore.add(
+			worldObj,
+			tilePos.x(),
+			tilePos.y(),
+			tilePos.z()
+		);
+
+		radius = BeaconStore.getRadius(
+			worldObj,
+			tilePos.x(),
+			tilePos.y(),
+			tilePos.z()
+		);
 	}
 
 	@Override
@@ -40,6 +63,4 @@ public class TileEntityBeacon extends TileEntity {
 
 	@Override
 	public void writeAdditionalData(@NotNull CompoundTag tag) {}
-
-
 }
