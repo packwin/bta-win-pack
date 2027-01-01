@@ -650,5 +650,1061 @@
       "amount": 2,
       "meta": 10
     }
-  }
-]
+    },
+    {
+      "name": "winmod:workbench/bed_white",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 0
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 14
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_white",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 0
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 14
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_orange",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 1
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 15
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_orange",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 16
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 15
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_magenta",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 2
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 12
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_magenta",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 32
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 12
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_lightblue",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 3
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 13
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_lightblue",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 48
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 13
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_yellow",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 4
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 10
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_yellow",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 64
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 10
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_lime",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 5
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 11
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_lime",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 80
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 11
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_pink",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 6
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 8
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_pink",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 96
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 8
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_gray",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 7
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 9
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_gray",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 112
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 9
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_silver",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 8
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 6
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_silver",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 128
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 6
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_cyan",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 9
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 7
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_cyan",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 144
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 7
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_purple",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 10
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 4
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_purple",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 160
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 4
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_blue",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 11
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 5
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_blue",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 176
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 5
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_brown",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 12
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 2
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_brown",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 192
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 2
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_green",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 13
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 3
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_green",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 208
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 3
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_red",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 14
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 0
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_red",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 224
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 0
+      },
+      "group": "seats"
+    },
+    {
+      "name": "winmod:workbench/bed_black",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CCW",
+        "PPP"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "minecraft:block/wool",
+            "meta": 15
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/bed",
+        "amount": 1,
+        "meta": 1
+      },
+      "group": "beds"
+    },
+    {
+      "name": "winmod:workbench/seat_black",
+      "type": "minecraft:crafting/shaped",
+      "pattern": [
+        "CWC",
+        "P P"
+      ],
+      "symbols": [
+        {
+          "symbol": "C",
+          "stack": {
+            "id": "minecraft:item/cloth"
+          }
+        },
+        {
+          "symbol": "W",
+          "stack": {
+            "id": "winmod:block/slab_wool",
+            "meta": 240
+          }
+        },
+        {
+          "symbol": "P",
+          "group": "minecraft:planks"
+        }
+      ],
+      "result": {
+        "id": "minecraft:item/seat",
+        "amount": 1,
+        "meta": 1
+      },
+      "group": "seats"
+    }
+  ]

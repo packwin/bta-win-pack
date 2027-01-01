@@ -7,15 +7,19 @@ import net.minecraft.client.gui.options.components.OptionsCategory;
 import net.minecraft.client.gui.options.data.OptionsPages;
 import net.minecraft.client.option.GameSettings;
 import net.minecraft.client.render.block.color.BlockColorCustom;
-import net.minecraft.client.render.block.model.BlockModelStandard;
+import net.minecraft.client.render.block.model.*;
 import net.minecraft.client.render.block.model.generic.BlockModelGeneric;
 import net.minecraft.client.render.block.model.generic.BlockModelGenericAxis;
-import net.minecraft.client.render.block.model.BlockModelSlab;
-import net.minecraft.client.render.block.model.BlockModelStairs;
 import net.minecraft.client.render.colorizer.Colorizers;
+import net.minecraft.client.render.item.model.ItemModelDispatcher;
 import net.minecraft.client.render.item.model.ItemModelStandard;
+import net.minecraft.core.block.Block;
+import net.minecraft.core.block.Blocks;
+import net.minecraft.core.item.Items;
 import net.minecraft.core.util.helper.Side;
 import packwin.winmod.client.model.block.*;
+import packwin.winmod.client.model.item.ItemModelFurnitureColoured;
+import packwin.winmod.mixin.DispatcherAccessor;
 import packwin.winmod.particles.ParticleSeaVentBubble;
 import turniplabs.halplibe.event.defs.ClientEvents;
 import turniplabs.halplibe.helper.ParticleHelper;
@@ -121,6 +125,21 @@ public class WMClient implements ClientModInitializer{
 					WMBlocks.LEAVES_APPLE_FLOWERING
 				)
 			);
+
+			@SuppressWarnings("unchecked")
+			DispatcherAccessor<Block<?>, BlockModel<?>> accessor =
+				(DispatcherAccessor<Block<?>, BlockModel<?>>)
+					(Object) BlockModelDispatcher.getInstance();
+
+			accessor.winmod$getDispatches().put(
+				Blocks.BED,
+				new BlockModelGenericBedColoured<>(Blocks.BED)
+			);
+
+			accessor.winmod$getDispatches().put(
+				Blocks.SEAT,
+				new BlockModelGenericSeatColoured<>(Blocks.SEAT)
+			);
 		});
 
 		ClientEvents.BLOCK_COLOR_RELOAD.listen(Key.of(WinMod.MOD_ID), dispatcher -> {
@@ -136,6 +155,14 @@ public class WMClient implements ClientModInitializer{
 
 			dispatcher.addDispatch(new ItemModelStandard(WMItems.COFFEE_ROASTED)
 				.setIcon("winmod:item/coffee_roasted"));
+
+			dispatcher.addDispatch(
+				new ItemModelFurnitureColoured(Items.BED, "bed")
+			);
+
+			dispatcher.addDispatch(
+				new ItemModelFurnitureColoured(Items.SEAT, "seat")
+			);
 		});
 
 		GameSettings.register(SpawnPreview.KEY);

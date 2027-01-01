@@ -11,6 +11,7 @@ import net.minecraft.core.util.collection.NamespaceID;
 import packwin.winmod.beacon.BlockLogicBeacon;
 import packwin.winmod.beacon.TileEntityBeacon;
 import packwin.winmod.blocks.*;
+import packwin.winmod.client.FurnitureCreativeInventory;
 import packwin.winmod.seavent.TileEntitySeaVent;
 import turniplabs.halplibe.helper.BlockBuilder;
 import turniplabs.halplibe.helper.creativeInventory.CreativeInventoryCategory;
@@ -58,6 +59,8 @@ public class WMBlocks {
 
 	public static void register() {
 //		int startingBlockID = 12000;
+
+		FurnitureCreativeInventory.register();
 
 		THATCH = new BlockBuilder(WinMod.MOD_ID)
 			.setHardness(.75f)

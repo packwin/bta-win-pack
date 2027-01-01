@@ -1,0 +1,131 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"bottom": "minecraft:block/bed/bottom",
+		"front": "minecraft:block/bed/head_front",
+		"side": "winmod:block/bed/lime/head_side",
+		"top": "winmod:block/bed/lime/head_top",
+		"overlay": "#front",
+		"particle_up": "#top",
+		"particle_down": "#bottom",
+		"particle_north": "#side",
+		"particle_south": "#side",
+		"particle_west": "#front",
+		"particle_east": "#front"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				0
+			],
+			"to": [
+				16,
+				9,
+				16
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						16,
+						7,
+						0,
+						16
+					],
+					"texture": "#side",
+					"cullface": "north"
+				},
+				"east": {
+					"uv": [
+						0,
+						7,
+						16,
+						16
+					],
+					"texture": "#front",
+					"cullface": "east"
+				},
+				"south": {
+					"uv": [
+						0,
+						7,
+						16,
+						16
+					],
+					"texture": "#side",
+					"cullface": "south"
+				},
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#top"
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				0,
+				16
+			],
+			"to": [
+				16,
+				3,
+				0
+			],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [
+					0,
+					0,
+					16
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						16,
+						13,
+						0,
+						16
+					],
+					"texture": "#side"
+				},
+				"east": {
+					"uv": [
+						0,
+						13,
+						16,
+						16
+					],
+					"texture": "#front"
+				},
+				"south": {
+					"uv": [
+						0,
+						13,
+						16,
+						16
+					],
+					"texture": "#side"
+				},
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#bottom"
+				}
+			}
+		}
+	]
+}

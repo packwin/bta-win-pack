@@ -22,7 +22,12 @@
     "MobTickMixin",
     "EntityDataMixin",
     "NetworkManagerMixin",
-    "PlayerListMixin"
+    "PlayerListMixin",
+    "BlockLogicBedMixin",
+    "BlockLogicSeatMixin",
+    "ItemBedMixin",
+    "ItemFurnitureMixin",
+    "ItemPlaceableMixin"
   ],
   "client": [
     "MinecraftMixin",
@@ -32,7 +37,8 @@
     "BlockModelFluidMixin",
     "PlayerLocalMixin",
     "EntityBoatClientMixin",
-    "PacketHandlerClientMixin"
+    "PacketHandlerClientMixin",
+    "DispatcherAccessor"
   ],
   "server": [
     "EntityBoatServerMixin",
