@@ -9,7 +9,7 @@
     "symbols": [
       { "symbol": "W", "stack": { "id": "minecraft:item/wheat" } }
     ],
-    "result": { "id": "winmod:block/thatch", "amount": 2 }
+    "result": { "id": "winmod:block/thatch", "amount": 8 }
   },
   {
     "name": "winmod:workbench/thatch_slab",
