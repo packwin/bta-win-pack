@@ -9,7 +9,7 @@
     "symbols": [
       { "symbol": "W", "stack": { "id": "minecraft:item/wheat" } }
     ],
-    "result": { "id": "winmod:block/thatch", "amount": 2 }
+    "result": { "id": "winmod:block/thatch", "amount": 8 }
   },
   {
     "name": "winmod:workbench/thatch_slab",
@@ -46,7 +46,7 @@
     "symbols": [
       { "symbol": "S", "stack": { "id": "minecraft:block/spinifex" } }
     ],
-    "result": { "id": "winmod:block/thatch", "amount": 1 }
+    "result": { "id": "winmod:block/thatch", "amount": 4 }
   },
   {
     "name": "winmod:workbench/coffee_bucket_iron_from_milk",
